@@ -5,5 +5,4 @@ I validatori sono stati implementati secondo le specifiche dell'[Agenzia delle E
 
 L'estensione espone anche un datatype booleano (ancora in versione beta) che permette l'inserimento du una breve descrizione (utile per accettazioni di regolamenti)
 
-
-
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
